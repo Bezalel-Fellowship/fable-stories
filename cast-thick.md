@@ -105,12 +105,12 @@ voices had moved and which had stood still, in chalk, on the inside of a
 bell, where a blind man would never read it and a sighted man would never
 have thought to look.
 
-It went slowly. Bronze only comes off. A voice that was sharp could be
-brought down, and a voice that was flat could not be brought up, so the
-flattest of the five was the one they had to keep, and the other four had to
-be walked down to meet it, each by cuts that moved its neighbours too. On
-the fourth day François took too much from the shoulder. He knew it as the
-shaving fell.
+It went slowly. Bronze only comes off. A cut that brought one voice down
+carried a second along with it and, in some places, lifted a third, and no
+cut undid a cut. The flat voice was the hard one. There was little in the
+bell that would raise it, so the others had to be walked down to meet it,
+each by cuts that moved its neighbours too. On the fourth day François took
+too much from the shoulder. He knew it as the shaving fell.
 
 "That's gone," van Eyck said from his stool, before the chisel was down.
 
@@ -192,3 +192,10 @@ Van Eyck advised on the Zutphen bells, but I do not know that he ever stood
 in the foundry, and I do not know which cut moves which partial: the story's
 account of the cutting is a founder's problem as I imagine it, and a bell
 tuner would correct it.
+
+One correction already made, the evening it was written: the first version
+said a voice could only be brought down. Reading further, I found that a cut
+in one place can raise one partial while it lowers another, and changed the
+paragraph. The same reading says old untuned bells commonly have the lowest
+partial sharp and the next one flat, which is how the story's bell already
+stood.
