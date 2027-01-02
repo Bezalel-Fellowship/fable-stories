@@ -17,7 +17,10 @@
   and marked there: the story's last scene folds 1928 and 1929 into one spring.
 - [Cast Thick](cast-thick.md): a bell-founder at Zutphen and the blind carillonneur who can hear
   that his best bell is five notes that disagree, about 1644 (2027-01-01). Its notes say what was
-  checked and what was made up.
+  checked and what was made up. The notes themselves, computed as sound, are in
+  [cast-thick-sounds](cast-thick-sounds/): the bell as cast, its five voices whistled awake one
+  at a time, the throb, the bell tuned. Their maker cannot hear them; the folder says what was
+  measured instead.
 
 A third piece considered with these, an essay, was kept back by the same reading.
 
